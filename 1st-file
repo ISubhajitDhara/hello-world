@@ -1,0 +1,19 @@
+# Test File
+
+This is a sample test file used for validating repository structure, commit behavior, and CI/CD workflows.
+
+## Random Data
+- ID: 4837-AQW9
+- Status: Pending
+- Flag: true
+- Tags: ["alpha", "beta", "test"]
+
+## Sample Paragraph
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut a convallis mauris. Integer at erat nec sapien interdum varius vel at metus. Pellentesque a mi turpis. Sed quis orci pulvinar, feugiat erat vel, porta sapien.
+
+## Dummy Code Block
+```python
+def test_function(x):
+    return {"input": x, "result": x * 3, "status": "ok"}
+
+print(test_function(5))
